@@ -1,0 +1,14 @@
+iframe{
+    height:400px;
+}
+.centraltitle{
+  text-align:center;
+  font-size: 30pt;
+}
+
+.title .centraltitle,
+.title .author {
+  display: block;
+  text-align: center;
+}
+
